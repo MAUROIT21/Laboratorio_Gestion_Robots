@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "R2-D2",
+    "nivelEnergia": 85,
+    "numeroSerie": 1001,
+    "cantidadTareas": 5
+  },
+  {
+    "nombre": "Wall-E",
+    "nivelEnergia": 15,
+    "numeroSerie": 1002,
+    "cantidadTareas": 12
+  },
+  {
+    "nombre": "Atlas",
+    "nivelEnergia": 60,
+    "numeroSerie": 2001,
+    "capacidadCarga": 120.5
+  },
+  {
+    "nombre": "Milton-B1",
+    "nivelEnergia": 99,
+    "numeroSerie": 3001,
+    "capacidadCarga": 155.0
+  },
+  {
+    "nombre": "iaSupreme",
+    "nivelEnergia": 10,
+    "numeroSerie": 77789,
+    "cantidadTareas": 15
+  },
+  {
+    "nombre": "NuevoRobotIA",
+    "nivelEnergia": 100,
+    "numeroSerie": 123323,
+    "cantidadTareas": 12
+  }
+]
